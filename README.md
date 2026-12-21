@@ -8,8 +8,8 @@
 <p align="center"><b>Your Claude Code plan usage, live in the GNOME top panel, macOS menu bar and Windows tray.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Srabon444/ai-quota-meter/actions/workflows/build.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Srabon444/ai-quota-meter/build.yml?branch=release&style=flat-square&label=CI"></a>
-  <a href="https://github.com/Srabon444/ai-quota-meter/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Srabon444/ai-quota-meter?style=flat-square&label=release"></a>
+  <a href="https://github.com/ashrafulsh/ai-quota-meter/actions/workflows/build.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ashrafulsh/ai-quota-meter/build.yml?branch=release&style=flat-square&label=CI"></a>
+  <a href="https://github.com/ashrafulsh/ai-quota-meter/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ashrafulsh/ai-quota-meter?style=flat-square&label=release"></a>
   <a href="https://extensions.gnome.org/extension/11808/ai-quota-meter/"><img alt="GNOME Shell extension" src="https://img.shields.io/badge/GNOME%20Shell-extension-4A86CF?style=flat-square&logo=gnome&logoColor=white"></a>
   <img alt="also on macOS | Windows" src="https://img.shields.io/badge/also%20on-macOS%20%7C%20Windows-f59e0b?style=flat-square">
   <a href="LICENSE"><img alt="license GPL-2.0" src="https://img.shields.io/badge/license-GPL--2.0-7a4a02?style=flat-square"></a>
@@ -39,7 +39,7 @@ Available as a GNOME Shell extension (Linux) and as a menu bar / system tray app
 
 ### GNOME (Ubuntu, Fedora, …)
 
-GNOME Shell 46 to 49. Install it from [extensions.gnome.org](https://extensions.gnome.org/extension/11808/), or download `ai-quota-meter-gnome-v….zip` from [Releases](https://github.com/Srabon444/ai-quota-meter/releases) and run:
+GNOME Shell 46 to 49. Install it from [extensions.gnome.org](https://extensions.gnome.org/extension/11808/), or download `ai-quota-meter-gnome-v….zip` from [Releases](https://github.com/ashrafulsh/ai-quota-meter/releases) and run:
 
 ```bash
 gnome-extensions install --force ai-quota-meter-gnome-v1.2.0.zip
@@ -55,14 +55,14 @@ gnome-extensions enable ai-quota-meter@srabon444.github.io
 
 ### macOS
 
-1. Download `ai-quota-meter-macos-v…-universal.zip` from [Releases](https://github.com/Srabon444/ai-quota-meter/releases) and unzip it.
+1. Download `ai-quota-meter-macos-v…-universal.zip` from [Releases](https://github.com/ashrafulsh/ai-quota-meter/releases) and unzip it.
 2. Move **AI Quota Meter.app** to Applications.
 3. The app is not notarized. The first time, right-click it and choose **Open**.
 4. When macOS asks to let it read the "Claude Code-credentials" keychain item, choose **Always Allow**. Claude Code keeps its login there on macOS.
 
 ### Windows
 
-Download `ai-quota-meter-windows-v…-amd64.exe` (or `-arm64.exe`) from [Releases](https://github.com/Srabon444/ai-quota-meter/releases) and run it. The icon appears in the system tray (it may sit under the `^` arrow); click it to see every account's usage.
+Download `ai-quota-meter-windows-v…-amd64.exe` (or `-arm64.exe`) from [Releases](https://github.com/ashrafulsh/ai-quota-meter/releases) and run it. The icon appears in the system tray (it may sit under the `^` arrow); click it to see every account's usage.
 
 To start it with Windows, press `Win + R`, type `shell:startup`, and put a shortcut to the exe in that folder.
 
